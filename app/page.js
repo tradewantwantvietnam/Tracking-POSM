@@ -1,5 +1,7 @@
 "use client";
 
+import { ITEMS } from "../lib/transform";
+import ProjectBlueprintButton from "./ProjectBlueprintButton";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import {
   BarChart,
@@ -883,6 +885,7 @@ export default function Page() {
           <button onClick={load} disabled={loading}>
             {loading ? "Đang tải…" : "Làm mới"}
           </button>
+<ProjectBlueprintButton data={data} />
 
           {/* Nút Báo cáo nhanh – chỉ hiện khi đã lọc miền/vùng */}
           {hasRegionFilter && (
